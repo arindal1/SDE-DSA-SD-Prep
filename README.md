@@ -25,7 +25,7 @@
 
 Welcome to my comprehensive **SDE Interview Prep** repository! This repo is a one-stop hub that covers **A-Z of Data Structures and Algorithms**, **System Design** and **CS Core** crafted specifically for mastering technical interviews at **product-based companies** and **high-growth startups**.
 
-Each problem is thoughtfully categorized, solved in **C++**, and accompanied by detailed **Markdown explanations** to help you understand the logic, intuition, and edge cases. Whether you're brushing up on fundamentals or tackling advanced topics — this repo's got you.
+Each problem is thoughtfully categorized, solved in **C++**, and accompanied by detailed **Markdown explanations** to help you understand the logic, intuition, and edge cases. Whether you're brushing up on fundamentals or tackling advanced topics - this repo's got you.
 
 📌 **DSA Sources**: [Striver's A2Z](https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z) , [NeetCode 150](https://neetcode.io/practice?tab=neetcode150) , [Blind 75](https://leetcode.com/problem-list/oizxjoit/) , [Top Interview 150](https://leetcode.com/studyplan/top-interview-150/) <br>
 📌 **System Design Sources**: [System Design Primer](https://github.com/donnemartin/system-design-primer)
@@ -731,7 +731,22 @@ Below 🔽🔽
 | 9a | Event Driven Jobs | [markdown](02.system_design/02.High_Level_Design/05.Background_Jobs/01.Event_Driven/README.md) |
 | 9b | Schedule Driven Jobs | [markdown](02.system_design/02.High_Level_Design/05.Background_Jobs/02.Schedule_Driven/README.md) |
 | |
-
+| 10 | Domain Name System | [markdown](/02.system_design/02.High_Level_Design/06.Domain_Name_System/README.md) |
+| 11 | Content Delivery Networks | [markdown](/02.system_design/02.High_Level_Design/07.Content_Delivery_Networks/README.md) |
+| |
+| 12a | Load Balancing | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/README.md) |
+| 12b | More on Load Balancers | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/02.More_On_LBs.md) |
+| 12c | Consistent Hashing | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/03.Consistent_Hashing.md) |
+| |
+| 13a | Application Layer | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/01.Application_Layer.md) |
+| 13b | Microservices | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/02.Microservices.md) |
+| 13c | Service Discovery | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/03.Service_Discovery.md) |
+| |
+| 14a | Databases | [markdown](/02.system_design/02.High_Level_Design/10.Databases/README.md) |
+| 14b | Relational DBMS | [markdown](/02.system_design/02.High_Level_Design/10.Databases/01.RDMS.md) |
+| 14c | No SQL | [markdown](/02.system_design/02.High_Level_Design/10.Databases/02.NoSQL.md) |
+| |
+| 15 | Caching in Distributed Systems | [markdown](/02.system_design/02.High_Level_Design/11.Caching/README.md) |
 
 
 </details>
