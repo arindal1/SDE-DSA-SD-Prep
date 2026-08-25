@@ -711,43 +711,35 @@ Below 🔽🔽
 
 <br>
 
-| Sl No. | Topic | Link |
-| -- | -- | -- |
-| 1 | HLD Overview | [markdown](02.system_design/02.High_Level_Design/README.md) |
-| 2 | How to Approach HLD | [markdown](02.system_design/02.High_Level_Design/01.Basics/How_To_Approach_System_Design.md) |
-| |
-| 3 | Scalability Overview | [markdown](02.system_design/02.High_Level_Design/02.Scaling/README.md) |
-| 4 | Performace vs Scalability | [markdown](02.system_design/02.High_Level_Design/02.Scaling/02.Performance_v_Scalability.md) |
-| 5 | Latency vs Throughput | [markdown](02.system_design/02.High_Level_Design/02.Scaling/03.Latency_v_Throughput.md) |
-| 5a | Latency for One Task | [markdown](02.system_design/02.High_Level_Design/02.Scaling/03.1.Latency_For_One_Task.cpp) |
-| 5b | Latency for Multiple Tasks | [markdown](02.system_design/02.High_Level_Design/02.Scaling/03.2.Throughput_For_Multiple_Tasks.cpp) |
-| 5c | Batching | [markdown](02.system_design/02.High_Level_Design/02.Scaling/03.3.Batching.cpp) |
-| 6 | Availability vs Consistency / CAP Theorem | [markdown](02.system_design/02.High_Level_Design/02.Scaling/04.Availability_v_Consistency.md) |
-| |
-| 7 | Consistency Patterns | [markdown](02.system_design/02.High_Level_Design/03.Consistency_Patterns/README.md) |
-| 8 | Availablity Patterns | [markdown](02.system_design/02.High_Level_Design/04.Availability_Patterns/README.md) |
-| |
-| 9 | Background Jobs | [markdown](02.system_design/02.High_Level_Design/05.Background_Jobs/README.md) |
-| 9a | Event Driven Jobs | [markdown](02.system_design/02.High_Level_Design/05.Background_Jobs/01.Event_Driven/README.md) |
-| 9b | Schedule Driven Jobs | [markdown](02.system_design/02.High_Level_Design/05.Background_Jobs/02.Schedule_Driven/README.md) |
-| |
-| 10 | Domain Name System | [markdown](/02.system_design/02.High_Level_Design/06.Domain_Name_System/README.md) |
-| 11 | Content Delivery Networks | [markdown](/02.system_design/02.High_Level_Design/07.Content_Delivery_Networks/README.md) |
-| |
-| 12a | Load Balancing | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/README.md) |
-| 12b | More on Load Balancers | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/02.More_On_LBs.md) |
-| 12c | Consistent Hashing | [markdown](/02.system_design/02.High_Level_Design/08.Load_Balancing/03.Consistent_Hashing.md) |
-| |
-| 13a | Application Layer | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/01.Application_Layer.md) |
-| 13b | Microservices | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/02.Microservices.md) |
-| 13c | Service Discovery | [markdown](/02.system_design/02.High_Level_Design/09.Application_Layer/03.Service_Discovery.md) |
-| |
-| 14a | Databases | [markdown](/02.system_design/02.High_Level_Design/10.Databases/README.md) |
-| 14b | Relational DBMS | [markdown](/02.system_design/02.High_Level_Design/10.Databases/01.RDMS.md) |
-| 14c | No SQL | [markdown](/02.system_design/02.High_Level_Design/10.Databases/02.NoSQL.md) |
-| |
-| 15 | Caching in Distributed Systems | [markdown](/02.system_design/02.High_Level_Design/11.Caching/README.md) |
 
+<pre>
+1. <a href="02.system_design/02.High_Level_Design/README.md">HLD Overview</a>
+├── 2. <a href="02.system_design/02.High_Level_Design/01.Basics/How_To_Approach_System_Design.md">How to Approach HLD</a>
+├── 3. <a href="02.system_design/02.High_Level_Design/02.Scaling/README.md">Scalability Overview</a>
+│   ├── 4. <a href="02.system_design/02.High_Level_Design/02.Scaling/02.Performance_v_Scalability.md">Performace vs Scalability</a>
+│   ├── 5. <a href="02.system_design/02.High_Level_Design/02.Scaling/03.Latency_v_Throughput.md">Latency vs Throughput</a>
+│   │   ├── 6. <a href="02.system_design/02.High_Level_Design/02.Scaling/03.1.Latency_For_One_Task.cpp">Latency for One Task</a>
+│   │   ├── 7. <a href="02.system_design/02.High_Level_Design/02.Scaling/03.2.Throughput_For_Multiple_Tasks.cpp">Latency for Multiple Tasks</a>
+│   │   └── 8. <a href="02.system_design/02.High_Level_Design/02.Scaling/03.3.Batching.cpp">Batching</a>
+│   └── 9. <a href="02.system_design/02.High_Level_Design/02.Scaling/04.Availability_v_Consistency.md">Availability vs Consistency / CAP Theorem</a>
+├── 10. <a href="02.system_design/02.High_Level_Design/03.Consistency_Patterns/README.md">Consistency Patterns</a>
+├── 11. <a href="02.system_design/02.High_Level_Design/04.Availability_Patterns/README.md">Availablity Patterns</a>
+├── 12. <a href="02.system_design/02.High_Level_Design/05.Background_Jobs/README.md">Background Jobs</a>
+│   ├── 13. <a href="02.system_design/02.High_Level_Design/05.Background_Jobs/01.Event_Driven/README.md">Event Driven Jobs</a>
+│   └── 14. <a href="02.system_design/02.High_Level_Design/05.Background_Jobs/02.Schedule_Driven/README.md">Schedule Driven Jobs</a>
+├── 15. <a href="/02.system_design/02.High_Level_Design/06.Domain_Name_System/README.md">Domain Name System</a>
+├── 16. <a href="/02.system_design/02.High_Level_Design/07.Content_Delivery_Networks/README.md">Content Delivery Networks</a>
+├── 17. <a href="/02.system_design/02.High_Level_Design/08.Load_Balancing/README.md">Load Balancing</a>
+│   ├── 18. <a href="/02.system_design/02.High_Level_Design/08.Load_Balancing/02.More_On_LBs.md">More on Load Balancers</a>
+│   └── 19. <a href="/02.system_design/02.High_Level_Design/08.Load_Balancing/03.Consistent_Hashing.md">Consistent Hashing</a>
+├── 20. <a href="/02.system_design/02.High_Level_Design/09.Application_Layer/01.Application_Layer.md">Application Layer</a>
+│   ├── 21. <a href="/02.system_design/02.High_Level_Design/09.Application_Layer/02.Microservices.md">Microservices</a>
+│   └── 22. <a href="/02.system_design/02.High_Level_Design/09.Application_Layer/03.Service_Discovery.md">Service Discovery</a>
+├── 23. <a href="/02.system_design/02.High_Level_Design/10.Databases/README.md">Databases</a>
+│   ├── 24. <a href="/02.system_design/02.High_Level_Design/10.Databases/01.RDMS.md">Relational DBMS</a>
+│   └── 25. <a href="/02.system_design/02.High_Level_Design/10.Databases/02.NoSQL.md">No SQL</a>
+└── 26. <a href="/02.system_design/02.High_Level_Design/11.Caching/README.md">Caching in Distributed Systems</a>
+</pre>
 
 </details>
 
