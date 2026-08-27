@@ -738,7 +738,23 @@ Below 🔽🔽
 ├── 23. <a href="/02.system_design/02.High_Level_Design/10.Databases/README.md">Databases</a>
 │   ├── 24. <a href="/02.system_design/02.High_Level_Design/10.Databases/01.RDMS.md">Relational DBMS</a>
 │   └── 25. <a href="/02.system_design/02.High_Level_Design/10.Databases/02.NoSQL.md">No SQL</a>
-└── 26. <a href="/02.system_design/02.High_Level_Design/11.Caching/README.md">Caching in Distributed Systems</a>
+├── 26. <a href="/02.system_design/02.High_Level_Design/11.Caching/README.md">Caching in Distributed Systems</a>
+├── 27. <a href="/02.system_design/02.High_Level_Design/12.Asynchronism/README.md">Asynchronism: Back Pressure, Task Queues, Message Queues</a>
+├── 28. <a href="/02.system_design/02.High_Level_Design/13.Idempotent_Operations/README.md">Idempotent Operations</a>
+├── 29. <a href="/02.system_design/02.High_Level_Design/14.Communication/README.md">Communication : HTTP, TCP, UDP</a>
+│   └── 30. <a href="/02.system_design/02.High_Level_Design/11.Caching/README.md">RPC, gRPC, REST, GraphQL</a>
+├── 31. <a href="/02.system_design/02.High_Level_Design/15.Performance_Antipatterns/01.Antipatterns_1.md">Performance Antipatterns I</a>
+│   └── 32. <a href="/02.system_design/02.High_Level_Design/15.Performance_Antipatterns/02.Antipatterns_2.md">Performance Antipatterns II</a>
+├── 33. <a href="/02.system_design/02.High_Level_Design/16.Monitoring/README.md">Monitoring</a>
+├── 34. Cloud Design Patterns
+│   ├── 34a. Data Management
+│   │   ├── <a href="/02.system_design/02.High_Level_Design/17.Cloud_Design_Patterns/01.Data_Management/01.Part_1.md">Velet Key, Static Content Hosting, Sharding</a>
+│   │   └── <a href="/02.system_design/02.High_Level_Design/17.Cloud_Design_Patterns/01.Data_Management/02.Part_2.md">Index Table, Event Sourcing, CQRS, Cache-Aside</a>
+│   ├── 34b. Messaging
+│   │   ├── <a href="/02.system_design/02.High_Level_Design/17.Cloud_Design_Patterns/02.Messaging/01.Part_1.md">Sequential Convoy, Scheduling Agent Supervisor, Queue-Based Load Leveling</a>
+│   │   ├── <a href="/02.system_design/02.High_Level_Design/17.Cloud_Design_Patterns/02.Messaging/02.Part_2.md">Pub/Sub, Priority Queue, Pipes & Filters</a>
+│   │   └── <a href="/02.system_design/02.High_Level_Design/17.Cloud_Design_Patterns/02.Messaging/03.Part_3.md">Competing Consumers, Choreography, Claim Check, Async Request Delay</a>
+│   └── 34c. Design & Implementation
 </pre>
 
 </details>
